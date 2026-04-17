@@ -1,0 +1,88 @@
+======================================================================
+POOLED REAPPRAISAL MODEL TESTING — Combined Sample (N=109)
+2-way RM-ANOVA: Valence(3) × Instruction(3)
+Valences: Pleasant, Unpleasant, Cigarette
+Instructions: View, Enhance, Suppress
+======================================================================
+
+=== 2-WAY RM-ANOVA: Valence(3) × Instruction(3) ===
+                  Source         SS  ddof1  ddof2         MS         F     p-unc  p-GG-corr       ng2       eps
+0                Valence  31.729955      2    212  15.864977  7.742833  0.000568   0.000627  0.013206  0.979626
+1            Instruction  15.306587      2    212   7.653294  3.868903  0.022371   0.023009  0.006414  0.983386
+2  Valence * Instruction  15.355985      4    424   3.838996  2.183296  0.070047   0.078419  0.006435  0.886732
+
+  Valence: F = 7.74, p = 0.0006 ***
+    eta2 = 0.013
+
+  Instruction: F = 3.87, p = 0.0224 *
+    eta2 = 0.006
+
+  Valence * Instruction: F = 2.18, p = 0.0700 ns
+    eta2 = 0.006
+
+
+=== WITHIN-VALENCE COMPARISONS ===
+
+--- Pleasant ---
+  View: M = 1.145, SD = 1.579, N = 107
+  Enhance: M = 0.701, SD = 1.491, N = 109
+  Suppress: M = 0.771, SD = 1.529, N = 107
+
+  View vs Enhance:
+    t(106) = 2.446, p = 0.0161 *
+    Cohen's d = 0.236 [0.044, 0.429]
+
+  View vs Suppress:
+    t(106) = 1.731, p = 0.0864 ns
+    Cohen's d = 0.167 [-0.023, 0.358]
+
+--- Unpleasant ---
+  View: M = 1.254, SD = 1.740, N = 107
+  Enhance: M = 0.835, SD = 1.642, N = 109
+  Suppress: M = 0.745, SD = 1.625, N = 107
+
+  View vs Enhance:
+    t(106) = 2.449, p = 0.0160 *
+    Cohen's d = 0.237 [0.045, 0.429]
+
+  View vs Suppress:
+    t(106) = 2.695, p = 0.0082 **
+    Cohen's d = 0.261 [0.068, 0.453]
+
+--- Cigarette ---
+  View: M = 0.457, SD = 1.645, N = 107
+  Enhance: M = 0.595, SD = 1.331, N = 109
+  Suppress: M = 0.493, SD = 1.580, N = 107
+
+  View vs Enhance:
+    t(106) = -0.923, p = 0.3582 ns
+    Cohen's d = -0.089 [-0.279, 0.101]
+
+  View vs Suppress:
+    t(106) = -0.209, p = 0.8349 ns
+    Cohen's d = -0.020 [-0.210, 0.169]
+
+
+============================================================
+BAYESIAN MODEL TESTING (BF01 — evidence for null)
+============================================================
+
+--- All (collapsed) ---
+  Reappraisal: mean=0.034, t=0.315, p=0.7531, BF01=8.929 (moderate (null))
+  Cognitive Load: mean=0.532, t=2.663, p=0.0090, BF01=0.328 (moderate (alternative))
+  Null: BF01=2.928 (anecdotal (null))
+
+--- Pleasant ---
+  Reappraisal: mean=-0.083, t=-0.485, p=0.6286, BF01=8.333 (moderate (null))
+  Cognitive Load: mean=0.831, t=2.269, p=0.0253, BF01=0.803 (anecdotal (alternative))
+  Null: BF01=6.693 (moderate (null))
+
+--- Unpleasant ---
+  Reappraisal: mean=0.062, t=0.319, p=0.7504, BF01=8.850 (moderate (null))
+  Cognitive Load: mean=0.956, t=3.023, p=0.0031, BF01=0.129 (moderate (alternative))
+  Null: BF01=1.146 (anecdotal (null))
+
+--- Cigarette ---
+  Reappraisal: mean=0.122, t=0.676, p=0.5005, BF01=7.463 (moderate (null))
+  Cognitive Load: mean=-0.193, t=-0.666, p=0.5065, BF01=7.519 (moderate (null))
+  Null: BF01=56.110 (very strong (null))

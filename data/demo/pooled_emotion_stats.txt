@@ -1,0 +1,38 @@
+======================================================================
+POOLED EMOTION EFFECT — Combined Sample (N=109)
+One-way RM-ANOVA: Valence (4 levels)
+Condition: VIEW only
+ROI: 10 a priori channels [7, 31, 37, 54, 55, 79, 80, 87, 106, 129]
+Time window: 400-800 ms
+======================================================================
+
+=== DESCRIPTIVE STATISTICS ===
+  Neutral     : M = 0.370, SD = 1.434, N = 107
+  Pleasant    : M = 1.145, SD = 1.579, N = 107
+  Unpleasant  : M = 1.254, SD = 1.740, N = 107
+  Cigarette   : M = 0.457, SD = 1.645, N = 107
+
+=== ONE-WAY RM-ANOVA: VALENCE (4 levels) ===
+    Source          SS   DF         MS          F         p-unc     p-GG-corr      ng2       eps sphericity   W-spher   p-spher
+0  Valence   67.179159    3  22.393053  12.640018  7.939094e-08  1.993997e-07  0.05806  0.930094      False  0.897416  0.045141
+1    Error  563.368727  318   1.771600        NaN           NaN           NaN      NaN       NaN        NaN       NaN       NaN
+
+  F = 12.64, p = 0.000000 ***, eta2 = 0.058
+
+
+=== PAIRWISE vs NEUTRAL (two-tailed) ===
+
+Pleasant vs Neutral:
+  t(106) = 4.238, p = 0.000048 ***
+  Cohen's d = 0.410 [0.212, 0.607]
+  Means: Pleasant = 1.145, Neutral = 0.370
+
+Unpleasant vs Neutral:
+  t(106) = 5.102, p = 0.000001 ***
+  Cohen's d = 0.493 [0.293, 0.694]
+  Means: Unpleasant = 1.254, Neutral = 0.370
+
+Cigarette vs Neutral:
+  t(106) = 0.543, p = 0.588329 ns
+  Cohen's d = 0.052 [-0.137, 0.242]
+  Means: Cigarette = 0.457, Neutral = 0.370

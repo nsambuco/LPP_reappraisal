@@ -1,0 +1,17 @@
+======================================================================
+COHORT COMPARISON: Discovery vs Replication
+Testing whether cohorts differ (expect ns → justifies pooling)
+======================================================================
+
+=== MIXED ANOVA: Valence(4) × Cohort(2) [VIEW only] ===
+        Source         SS  DF1  DF2         MS          F         p-unc     p-GG-corr       np2       eps sphericity   W-spher   p-spher
+0       Cohort  12.791136    1  105  12.791136   2.614396  1.088984e-01           NaN  0.024294       NaN        NaN       NaN       NaN
+1      Valence  67.179159    3  315  22.393053  12.583137  8.626453e-08  1.993997e-07  0.107015  0.930094      False  0.897416  0.045141
+2  Interaction   2.792186    3  315   0.930729   0.522996  6.667642e-01           NaN  0.004956       NaN        NaN       NaN       NaN
+  Cohort: F = 2.61, p = 0.1089 ns
+  Valence: F = 12.58, p = 0.0000 ***
+  Interaction: F = 0.52, p = 0.6668 ns
+
+
+=== MIXED ANOVA: Valence(3) × Instruction(3) × Cohort(2) ===
+  Mixed ANOVA failed: within and between factors must both be strings referring to a column in the data. Specifying multiple within and between factors is currently not supported. For more information, see: https://github.com/raphaelvallat/pingouin/issues/136

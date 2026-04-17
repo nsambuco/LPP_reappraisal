@@ -1,0 +1,7 @@
+valence,contrast,t,df,p,d,d_lo,d_hi,significant
+Pleasant,View_vs_Enhance,2.446,106,0.0161,0.236,0.044,0.429,*
+Pleasant,View_vs_Suppress,1.731,106,0.0864,0.167,-0.023,0.358,ns
+Unpleasant,View_vs_Enhance,2.449,106,0.016,0.237,0.045,0.429,*
+Unpleasant,View_vs_Suppress,2.695,106,0.0082,0.261,0.068,0.453,**
+Cigarette,View_vs_Enhance,-0.923,106,0.3582,-0.089,-0.279,0.101,ns
+Cigarette,View_vs_Suppress,-0.209,106,0.8349,-0.02,-0.21,0.169,ns

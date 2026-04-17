@@ -1,0 +1,13 @@
+Effect,N,d,CI_lo,CI_hi,t,p,BF01
+Pleasant > Neutral,107,0.41,0.212,0.607,4.238,0.0,-
+Unpleasant > Neutral,107,0.493,0.293,0.694,5.102,0.0,-
+Cigarette > Neutral,107,0.052,-0.137,0.242,0.543,0.5883,-
+Reappraisal contrast,107,0.03,-0.159,0.22,0.315,0.7531,8.93
+Cognitive Load contrast,107,0.257,0.065,0.45,2.663,0.009,0.33
+Null model (no instruction),-,-,-,-,-,-,2.93
+Pleasant: View vs Enhance,107,0.236,0.044,0.429,2.446,0.0161,-
+Pleasant: View vs Suppress,107,0.167,-0.023,0.358,1.731,0.0864,-
+Unpleasant: View vs Enhance,107,0.237,0.045,0.429,2.449,0.016,-
+Unpleasant: View vs Suppress,107,0.261,0.068,0.453,2.695,0.0082,-
+Cigarette: View vs Enhance,107,-0.089,-0.279,0.101,-0.923,0.3582,-
+Cigarette: View vs Suppress,107,-0.02,-0.21,0.169,-0.209,0.8349,-

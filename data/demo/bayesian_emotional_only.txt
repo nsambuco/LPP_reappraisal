@@ -1,0 +1,35 @@
+============================================================
+BAYESIAN MODEL TESTING — EMOTIONAL PICTURES ONLY
+N = 109 (pooled Discovery + Replication)
+Valences: Pleasant + Unpleasant (collapsed)
+============================================================
+
+--- Reappraisal ---
+  Mean diff = -0.0103
+  t(106) = -0.085, p = 0.9327
+  Cohen's d = -0.008
+  BF10 = 0.1075
+  BF01 = 9.299 → moderate (null)
+
+--- Cognitive Load ---
+  Mean diff = 0.8939
+  t(106) = 3.458, p = 0.0008
+  Cohen's d = 0.334
+  BF10 = 26.9628
+  BF01 = 0.037 → strong (alternative)
+
+--- Null ---
+  Mean diff = 0.4469
+  t(106) = 3.458, p = 0.0008
+  Cohen's d = 0.334
+  BF10 = 26.9628
+  BF01 = 0.037 → strong (alternative)
+
+============================================================
+COMPARISON: Emotional-only vs All-valence BF01
+============================================================
+Model                  All-Valence BF01   Emotional BF01
+--------------------------------------------------------
+Reappraisal                       8.929            9.299
+Cognitive Load                    0.328            0.037
+Null                              2.928            0.037
