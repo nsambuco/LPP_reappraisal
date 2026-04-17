@@ -1,4 +1,5 @@
-# Reappraisal leaves a neural signature of demand, not regulation — Analysis code
+# Emotion regulation or dual task? Disassociation of neural and behavioral measures <img width="468" height="76" alt="image" src="https://github.com/user-attachments/assets/1918faad-2f2b-4db6-bcf9-adec8dadb003" />
+ — Analysis code
 
 ## Description
 
